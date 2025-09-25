@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: tech-store-api
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://<LINK DO BANCO DE DADOS>:3306/tech-store
+    username: root
+    password: <SENHA>
+  jpa:
+    hibernate:
+      --ddl-auto:  update
+    properties:
+      show-sql: false
+      open-in-view: false
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+        format_sql: true
